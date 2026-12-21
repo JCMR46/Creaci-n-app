@@ -43,26 +43,16 @@ export default function Home() {
       <section className="relative -translate-y-6 w-full max-w-sm text-center">
 
         {/* LOGOTIPO */}
-
-        <div className="-mb-7 flex justify-center">
-
-          <Image
-
-            src="/logo-eess.png"
-
-            alt="Logotipo APP EESS"
-
-            width={146}
-
-            height={145}
-
-            priority
-
-            className="h-auto w-36 sm:w-40"
-
-          />
-
-        </div>
+<div className="relative -mb-7 h-36">
+  <Image
+    src="/logo-eess.png"
+    alt="Logotipo APP EESS"
+    width={146}
+    height={145}
+    priority
+    className="absolute bottom-0 left-1/2 h-auto w-52 -translate-x-1/2"
+  />
+</div>
 
         {/* TITULO */}
 
