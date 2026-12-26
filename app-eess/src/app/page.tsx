@@ -4,6 +4,8 @@ import { useState } from "react";
 
 import Image from "next/image";
 
+import Link from "next/link";
+
 export default function Home() {
 
   const [correo, setCorreo] = useState("");
@@ -178,27 +180,12 @@ export default function Home() {
 
           <div className="pt-2 text-center">
 
-            <button
-
-              type="button"
-
-              onClick={() =>
-
-                setMensaje(
-
-                  "La recuperación de contraseña estará disponible próximamente."
-
-                )
-
-              }
-
-              className="text-sm font-semibold text-gray-900 underline"
-
-            >
-
-              OLVIDÉ MI CONTRASEÑA
-
-            </button>
+            <Link
+  href="/recuperar-contrasena"
+  className="text-sm font-semibold text-gray-900 underline"
+>
+  OLVIDÉ MI CONTRASEÑA
+</Link>
 
           </div>
 
